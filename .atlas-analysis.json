@@ -1,0 +1,112 @@
+{
+  "projectType": "saas",
+  "projectName": "User Management System",
+  "projectDescription": "Full-stack user management application built with .NET 8, Angular 20, and SQL Server for secure user administration.",
+  "theme": "mint",
+  "primaryColor": "#0284c7",
+  "lightColor": "#38bdf8",
+  "darkColor": "#0c4a6e",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/clean-architecture",
+              "architecture/frontend-structure"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/authentication",
+              "features/user-management",
+              "features/security"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/local-development",
+              "deployment/configuration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/register",
+              "api/auth/login"
+            ]
+          },
+          {
+            "group": "Users",
+            "pages": [
+              "api/users/get-all",
+              "api/users/get-by-id",
+              "api/users/create",
+              "api/users/update",
+              "api/users/delete"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Backend",
+            "pages": [
+              "development/backend/structure",
+              "development/backend/cqrs-pattern",
+              "development/backend/testing"
+            ]
+          },
+          {
+            "group": "Frontend",
+            "pages": [
+              "development/frontend/structure",
+              "development/frontend/components",
+              "development/frontend/services"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "JWT-based authentication and authorization",
+    "Complete CRUD operations for user management",
+    "Clean Architecture with CQRS pattern using MediatR",
+    "Angular 20 SPA with standalone components",
+    "Docker containerization for easy deployment",
+    "SQLite database with Entity Framework Core",
+    "Swagger/OpenAPI documentation",
+    "Unit testing with xUnit and Moq"
+  ],
+  "publicApiSurface": [
+    "POST /api/auth/register",
+    "POST /api/auth/login",
+    "GET /api/users",
+    "GET /api/users/{id}",
+    "POST /api/users",
+    "PUT /api/users/{id}",
+    "DELETE /api/users/{id}"
+  ]
+}
